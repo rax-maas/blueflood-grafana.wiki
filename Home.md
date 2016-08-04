@@ -1,1 +1,1 @@
-Welcome to the blueflood-grafana wiki!
+Welcome to the blueflood-grafana plugin wiki!
