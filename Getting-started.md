@@ -1,4 +1,4 @@
-# Setting up Grafana 3.0 with Blueflood/Rackspace-metrics.
+# Grafana 3.0 with Blueflood/Rackspace-metrics setup.
 
 ## Installation
 * Follow the instructions mentioned on the [README.md](https://github.com/rackerlabs/blueflood-grafana) file of this repository.
