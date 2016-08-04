@@ -1,18 +1,9 @@
-# Setting up Grafana 3.0 with Blueflood.
+# Setting up Grafana 3.0 with Blueflood/Rackspace-metrics.
 
-## Prerequisites
-* Running Blueflood (also Cassandra and Elasticsearch).
-* Running Graphite-API with Blueflood Finder
+## Installation
+* Follow the instructions mentioned on the [README.md](https://github.com/rackerlabs/blueflood-grafana) file of this repository.
 
-note: If you find it difficult to drive stick shift, go to [10 minute guide](https://github.com/rackerlabs/blueflood/wiki/10-Minute-Guide) and satiate the above requirements using Method 1 (docker-compose).
-
-## Steps involved
-* Install [Grafana 3.0](http://docs.grafana.org/installation/)
-* Go to plugins directory (generally /var/lib/grafana/plugins/)
-* ```git clone https://github.com/rackerlabs/blueflood-grafana-graphite_api-plugin```
-* Restart Grafana.
-
-## Next Steps
+## Configuring Grafana
 * Go to URL of your Grafana server.
 * Sign Up!
 ![alt tag](https://raw.githubusercontent.com/goru97/images/master/Grafana_Graphite_API_Plugin/01_SignUp.png)
